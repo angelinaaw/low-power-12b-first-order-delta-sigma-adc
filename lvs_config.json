@@ -17,5 +17,5 @@
     "$UPRJ_ROOT/src/layout/integration/ADC_v16_final_LVS_reference.spice"
   ],
   "LVS_VERILOG_FILES": [],
-  "LAYOUT_FILE": "$UPRJ_ROOT/src/layout/integration/ADC_v20_Hierarchical.gds"
+  "LAYOUT_FILE": "$UPRJ_ROOT/padring/BV/A52_BV.gds"
 }
