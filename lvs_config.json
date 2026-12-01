@@ -3,8 +3,8 @@
   "INCLUDE_CONFIGS": [
     "$LVS_ROOT/tech/$PDK/lvs_config.base.json"
   ],
-  "TOP_SOURCE": "integration_cell_v1",
-  "TOP_LAYOUT": "integration_cell_v1",
+  "TOP_SOURCE": "A52_BV",
+  "TOP_LAYOUT": "A52_BV",
   "EXTRACT_TYPE": "digital",
   "EXTRACT_FLATGLOB": [
     "cap_mim*"
@@ -14,7 +14,8 @@
   "LVS_NOFLATTEN": [],
   "LVS_IGNORE": [],
   "LVS_SPICE_FILES": [
-    "$UPRJ_ROOT/src/layout/integration/ADC_v16_final_LVS_reference.spice"
+    "$UPRJ_ROOT/src/layout/integration/ADC_v16_final_LVS_reference.spice",
+    "$UPRJ_ROOT/padring/BV/A52_BV_LVS_reference.spice"
   ],
   "LVS_VERILOG_FILES": [],
   "LAYOUT_FILE": "$UPRJ_ROOT/padring/BV/A52_BV.gds"

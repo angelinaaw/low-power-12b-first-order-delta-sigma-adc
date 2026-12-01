@@ -1,0 +1,27 @@
+* A52 BV block LVS schematic wrapper.
+* Load alongside ADC_v16_final_LVS_reference.spice.
+* Zero-ohm entries represent intentional metal ties.
+* Magic uses load_en_PD as the representative of the DVSS alias group.
+.subckt A52_BV AVSS Vbiasn Vbiasp VCM VREFP Vinn Vinp AVDD DVSS
++ rst_PU rst_PD rst in_clk_PU in_clk_PD in_clk
++ serial_out_CS serial_out_SL serial_out_IE serial_out_OE serial_out_PU serial_out_PD
++ serial_out_OUT serial_out_PDRV0 serial_out_PDRV1 serial_out_IN
++ load_en_PU load_en_PD load_en DVDD
+XADC AVSS Vbiasn Vbiasp VCM VREFP Vinn Vinp AVDD load_en_PD rst in_clk serial_out_OUT
++ DVDD load_en integration_cell_v1
+Rrst_PU rst_PU load_en_PD 0
+Rrst_PD rst_PD load_en_PD 0
+Rin_clk_PU in_clk_PU load_en_PD 0
+Rin_clk_PD in_clk_PD load_en_PD 0
+Rserial_out_CS serial_out_CS load_en_PD 0
+Rserial_out_SL serial_out_SL load_en_PD 0
+Rserial_out_IE serial_out_IE load_en_PD 0
+Rserial_out_OE serial_out_OE DVDD 0
+Rserial_out_PU serial_out_PU load_en_PD 0
+Rserial_out_PD serial_out_PD load_en_PD 0
+Rserial_out_PDRV0 serial_out_PDRV0 load_en_PD 0
+Rserial_out_PDRV1 serial_out_PDRV1 load_en_PD 0
+Rload_en_PU load_en_PU load_en_PD 0
+Rground_alias DVSS load_en_PD 0
+* serial_out_IN is intentionally unused in transmit-only operation.
+.ends A52_BV
